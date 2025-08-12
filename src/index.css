@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+
+    --radius: 0.5rem;
+
+    --custom-red: 346 77% 50%; /* #F43F5E - Heart Red */
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Base Colors */
+    --background: 0 0% 9%; /* #171717 */
+    --foreground: 0 0% 95%; /* #F1F1F1 - Primary Text */
+
+    /* Card and Surface Colors */
+    --card: 0 0% 12%; /* #1F1F1F - Card Surface */
+    --card-foreground: 0 0% 95%; /* #F1F1F1 */
+
+    --popover: 0 0% 12%; /* #1F1F1F */
+    --popover-foreground: 0 0% 95%; /* #F1F1F1 */
+
+    /* Primary and Secondary */
+    --primary: 0 0% 18%; /* #2E2E2E - Button Primary BG */
+    --primary-foreground: 0 0% 98%; /* #F9FAFB - Button Text */
+
+    --secondary: 0 0% 14%; /* #232323 - Hover Background */
+    --secondary-foreground: 0 0% 95%; /* #F1F1F1 */
+
+    /* Muted Colors */
+    --muted: 0 0% 14%; /* #232323 */
+    --muted-foreground: 0 0% 66%; /* #A8A8A8 - Secondary Text */
+
+    /* Accent */
+    --accent: 0 0% 18%; /* #2E2E2E */
+    --accent-foreground: 0 0% 95%; /* #F1F1F1 */
+
+    /* Destructive */
+    --destructive: 0 84% 60%; /* #DC2626 - Error Red */
+    --destructive-foreground: 0 0% 98%; /* #F9FAFB */
+
+    /* Borders and Inputs */
+    --border: 0 0% 17%; /* #2C2C2C - Border Color */
+    --input: 0 0% 11%; /* #1C1C1C - Input BG */
+    --ring: 0 0% 100% 0.5; /* #FFFFFF80 - Focus Outline */
+
+    /* Sidebar Colors - Using shadcn/ui dark mode palette */
+    --sidebar-background: 240 5.9% 10%; /* #1a1a1a */
+    --sidebar-foreground: 240 4.8% 95.9%; /* #f5f5f5 */
+    --sidebar-primary: 0 0% 98%; /* #fafafa */
+    --sidebar-primary-foreground: 240 5.9% 10%; /* #1a1a1a */
+    --sidebar-accent: 240 3.7% 15.9%; /* #262626 */
+    --sidebar-accent-foreground: 240 4.8% 95.9%; /* #f5f5f5 */
+    --sidebar-border: 240 3.7% 15.9%; /* #262626 */
+    --sidebar-ring: 217.2 91.2% 59.8%; /* #3b82f6 */
+
+    /* Custom Colors for Tags */
+    --tag-blue: 217 91% 60%; /* #3B82F6 */
+    --tag-green: 160 84% 39%; /* #10B981 */
+    --tag-orange: 25 95% 53%; /* #F97316 */
+    --tag-red: 0 84% 60%; /* #EF4444 */
+    --tag-yellow: 48 96% 53%; /* #EAB308 */
+    --tag-teal: 173 80% 36%; /* #14B8A6 */
+    --tag-purple: 262 83% 58%; /* #A855F7 */
+    --tag-pink: 330 81% 60%; /* #EC4899 */
+    --tag-indigo: 226 100% 66%; /* #6366F1 */
+    --tag-lime: 88 77% 78%; /* #84CC16 */
+
+    /* Accent Colors */
+    --custom-red: 346 77% 50%; /* #F43F5E - Heart Red */
+    --heart-red: 346 77% 50%; /* #F43F5E */
+    --success-green: 142 76% 36%; /* #22C55E */
+    --warning-yellow: 48 96% 53%; /* #FACC15 */
+    --error-red: 0 84% 60%; /* #DC2626 */
+    --info-blue: 217 91% 60%; /* #60A5FA */
+
+    /* Additional UI Elements */
+    --hover-background: 0 0% 14%; /* #232323 */
+    --input-border: 0 0% 20%; /* #333333 */
+    --placeholder: 0 0% 47%; /* #777777 */
+    --scrollbar-track: 0 0% 12%; /* #1F1F1F */
+    --scrollbar-thumb: 0 0% 23%; /* #3A3A3A */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  /* Component styles can be added here */
+}

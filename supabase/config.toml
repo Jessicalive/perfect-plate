@@ -1,0 +1,5 @@
+
+project_id = "cllytmjbemgebxlaegjw"
+
+[functions.parse-recipe]
+verify_jwt = false
