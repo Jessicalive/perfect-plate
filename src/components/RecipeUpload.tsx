@@ -97,7 +97,7 @@ const RecipeUpload = memo(({ onRecipeAnalyzed, onLoadingChange }: RecipeUploadPr
             </>
           ) : (
             <>
-              Add Recipe
+              Search Recipe
               <ArrowRight className="ml-2 w-4 h-4 opacity-70 group-hover:opacity-100 transition-opacity" />
             </>
           )}

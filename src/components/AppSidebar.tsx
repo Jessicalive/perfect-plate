@@ -172,7 +172,7 @@ export function AppSidebar() {
                 onClick={() => { handleNavigate('/'); window.location.href = "/"; }}
                 className={location.pathname === '/' ? 'bg-sidebar-accent text-sidebar-accent-foreground' : ''}
               > 
-                <Plus className="w-5 h-5 mr-2" /> Add Recipe
+                <Plus className="w-5 h-5 mr-2" /> Search Recipe
               </SidebarMenuButton>
             </SidebarMenuItem>
             <SidebarMenuItem>
